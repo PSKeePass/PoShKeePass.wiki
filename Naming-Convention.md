@@ -1,1 +1,3 @@
-KeePass should be spelled out in any CMdlet
+KeePass should be spelled out in any Cmdlet:
+
+`Get-KeePassEntry`
