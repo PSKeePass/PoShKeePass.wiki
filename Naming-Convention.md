@@ -1,14 +1,14 @@
 ## Cmdlets and Functions:
 
 ### CLI Cmdlets
-Cmdlets with the intention of being used directly on the Command Line (in PowerShell console) must be named with "KeePass" as the noun's prefix. This prevents ambiguity, and promotes discover-ability. 
+Cmdlets with the intention of being used directly on the Command Line (in PowerShell console) must be named with _KeePass_ as the noun's prefix. This prevents ambiguity, and promotes discover-ability. 
 
 Example:
 
 `Get-KeePassEntry`
 
 ### Scripting Cmdlets
-Cmdlets with the intention of being used to script with must be named with "KP" as the noun's prefix. This will help prevent discovering these cmdlets from the CLI, and any confusion of the intention of the cmdlet.
+Cmdlets with the intention of being used to script with must be named with _KP_ as the noun's prefix. This will help prevent discovering these cmdlets from the CLI, and any confusion of the intention of the cmdlet.
 
 Example:
 
