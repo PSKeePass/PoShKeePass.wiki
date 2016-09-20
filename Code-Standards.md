@@ -4,3 +4,6 @@ Our goal is to meet all of the standards recommended on MSDN and their [Strongly
 
 Any exceptions or custom guidelines you will find here on this wiki.
 
+#Standards
+
+[[Naming Conventions|Naming-Convention]] 
