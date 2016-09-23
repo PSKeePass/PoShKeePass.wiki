@@ -50,3 +50,16 @@ New-KeePassDatabaseConfiguration -DatabaseProfileName 'KeyFileAndWindowsAccountD
 ```powershell
 New-KeePassDatabaseConfiguration -DatabaseProfileName 'WinDB' -DatabasePath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\WindowsDB.kdbx" -UseNetworkAccount
 ```
+
+## Getting KeePass Entries
+
+Now that you have a KeePass database configuration profile getting KeePass entries is pretty easy.
+
+```powershell
+Get-KeePassEntry -AsPlainText -DatabaseProfileName TestDB
+
+Title           UserName   Password FullPath
+-----           --------   -------- --------
+Sample Entry    User Name  Password PSKeePassTestDatabase
+Sample Entry #2 Michael321 12345    PSKeePassTestDatabase
+```
