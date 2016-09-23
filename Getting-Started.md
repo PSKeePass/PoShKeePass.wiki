@@ -10,7 +10,7 @@ Import-Module 'C:\your\path\PSKeePass'
 
 This is used to store the location of your database file and what type of authentication you use so the authentication process can be automated as much as possible when you go to interact with your database. 
 
-You can view the actual file (KeePassConfiguration.xml) in the PSKeePass Module Directory once it is created. 
+You can view the actual **config file** (KeePassConfiguration.xml) in the **PSKeePass Module Directory** once it is created. 
 
 To create this profile use the `New-KeePassDatabaseConfiguration` function, which supports the following options.
 
