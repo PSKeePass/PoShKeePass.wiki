@@ -90,7 +90,7 @@ TestTitle TestUser v2KVQT5cpX8jNsfN9iKk PSKeePassTestDatabase/General
 ```
 
 ## Other Supported Functions
-
+Feel free to view the help text on these functions for more examples and notes.
 ```powershell
 (Get-Module PSKeePass | Select-Object -exp ExportedCommands).Keys
 ConvertTo-KPPSObject
