@@ -1,4 +1,4 @@
-Getting started with PSKeePass is fairly simple and requires a basic initial setup.
+Getting started with PSKeePass is fairly simple and requires a small initial setup.
 
 ## Setup
 
