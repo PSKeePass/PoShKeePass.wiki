@@ -55,6 +55,8 @@ New-KeePassDatabaseConfiguration -DatabaseProfileName 'WinDB' -DatabasePath "C:\
 
 Now that you have a KeePass database configuration profile getting KeePass entries is pretty easy.
 
+### Examples
+* Get all KeePass entires as a plain text powershell object.
 ```powershell
 Get-KeePassEntry -AsPlainText -DatabaseProfileName TestDB
 
@@ -62,4 +64,27 @@ Title           UserName   Password FullPath
 -----           --------   -------- --------
 Sample Entry    User Name  Password PSKeePassTestDatabase
 Sample Entry #2 Michael321 12345    PSKeePassTestDatabase
+```
+
+* Get all KeePass entries of a specific group.
+In order to do this you must specify the _group path_ in which the entries you are looking for are stored.
+
+For example if I want to get all of the entries of the group _General_ I would specify a path like this: `PSKeePasTestDatabase/General`.
+
+So a couple of things to note here about Group Paths:
+
+1. They are delimited by a forward slash `/`.
+
+2. The Root-Group/Database Name must be included in the path.
+
+3. There is no trailing forward slash at the end of the path.
+
+4. Paths are **not** case sensitive.
+
+```powershell
+Get-KeePassEntry -KeePassEntryGroupPath 'pskeepasstestdatabase/General' -AsPlainText -DatabaseProfileName TestDB
+
+Title     UserName Password             FullPath
+-----     -------- --------             --------
+TestTitle TestUser v2KVQT5cpX8jNsfN9iKk PSKeePassTestDatabase/General
 ```
