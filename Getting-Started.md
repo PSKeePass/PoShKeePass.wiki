@@ -14,35 +14,39 @@ You can view the actual file (KeePassConfiguration.xml) in the PSKeePass Module 
 
 To create this profile use the `New-KeePassDatabaseConfiguration` function, which supports the following options.
 
-`-DatabaseProfileName`
+1. `-DatabaseProfileName`
 Specify the name of the new profile.
 
-1. `-DatabasePath`
+2. `-DatabasePath`
 Specify the location of the KeePass database file (.kdbx).
 
-2. `-KeyPath`
+3. `-KeyPath`
 Specify the location of the KeePass Key Authentication file if you use one.
 
-3. `-UseMasterKey`
+4. `-UseMasterKey`
 Specify this switch (boolean) flag if your KeePass database uses a password for authentication.
 
-4. `-UseNetworkAccount`
+5. `-UseNetworkAccount`
 Specify this switch (boolean) flag if your KeePass database uses your Windows Account for authentication.
 
+**Important Note:**
+Currently the authentication combination of a **KeyFile, MasterKey and Windows Account** is **not supported**. All other combinations are supported.
 
-* Example create a database profile with the authentication type that uses a KeyFile:
+### Examples
+
+* Create a database profile with the authentication type that uses a KeyFile:
 ```powershell
 New-KeePassDatabaseConfiguration -DatabaseProfileName 'KeyFileDB' -DatabasePath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyFile.kdbx" -KeyPath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyFile.key"
 ```
-* Example create a database profile with the authentication type that uses a KeyFile and MasterKey (aka Password):
+* Create a database profile with the authentication type that uses a KeyFile and MasterKey (aka Password):
 ```powershell
 New-KeePassDatabaseConfiguration -DatabaseProfileName 'KeyAndMasterKeyDB' -DatabasePath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyAndMaster.kdbx" -KeyPath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyAndMaster.key"
 ```
-* Example create a database profile with the authentication type that uses a KeyFile and a Windows Account:
+* Create a database profile with the authentication type that uses a KeyFile and a Windows Account:
 ```powershell
 New-KeePassDatabaseConfiguration -DatabaseProfileName 'KeyFileAndWindowsAccountDB' -DatabasePath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyFile.kdbx" -KeyPath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\KeyFile.key" -UseNetworkAccount
 ```
-* Example create a database profile with the authentication type that uses a Windows Account:
+* Create a database profile with the authentication type that uses a Windows Account:
 ```powershell
 New-KeePassDatabaseConfiguration -DatabaseProfileName 'WinDB' -DatabasePath "C:\dev\git\PSKeePass\Test\Includes\AuthenticationDatabases\WindowsDB.kdbx" -UseNetworkAccount
 ```
