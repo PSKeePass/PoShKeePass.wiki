@@ -88,3 +88,22 @@ Title     UserName Password             FullPath
 -----     -------- --------             --------
 TestTitle TestUser v2KVQT5cpX8jNsfN9iKk PSKeePassTestDatabase/General
 ```
+
+## Other Supported Functions
+
+```powershell
+(Get-Module PSKeePass | Select-Object -exp ExportedCommands).Keys
+ConvertTo-KPPSObject
+Get-KeePassDatabaseConfiguration
+Get-KeePassEntry
+Get-KeePassGroup
+New-KeePassDatabaseConfiguration
+New-KeePassEntry
+New-KeePassGroup
+New-KeePassPassword
+Remove-KeePassDatabaseConfiguration
+Remove-KeePassEntry
+Remove-KeePassGroup
+Update-KeePassEntry
+Update-KeePassGroup
+```
