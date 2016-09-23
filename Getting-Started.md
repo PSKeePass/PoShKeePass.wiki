@@ -4,8 +4,10 @@ Getting started with PSKeePass is fairly simple and requires a small initial set
 
 * Once you have the PSKeePass module then you will need to import it.
 ```powershell
-Import-Module 'C:\your\path\PSKeePass'
+Import-Module 'C:\your\path\PSKeePass' -Force
 ```
+I like to use the `-Force` flag all the time just so when I make an edit to the module I know I will always get the updated code.
+
 * Next you will need to create a PSKeePass Database Configuration Profile.
 
 This is used to store the location of your database file and what type of authentication you use so the authentication process can be automated as much as possible when you go to interact with your database. 
