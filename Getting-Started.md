@@ -1,7 +1,7 @@
 Getting started with PSKeePass is fairly simple and requires a small initial setup.
 
 ## Install
-*If you would like to install this module from the PSGallery, run the following command.
+* If you would like to install this module from the PSGallery, run the following command.
 
 ```powershell
 Install-Module -Name PoShKeePass
