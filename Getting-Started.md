@@ -38,9 +38,6 @@ Specify this switch (boolean) flag if your KeePass database uses a password for 
 5. `-UseNetworkAccount`
 Specify this switch (boolean) flag if your KeePass database uses your Windows Account for authentication.
 
-**Important Note:**
-Currently the authentication combination of a **KeyFile, MasterKey and Windows Account** is **not supported**. All other combinations are supported.
-
 ### Examples
 
 * Create a database profile with the authentication type that uses a KeyFile:
